@@ -22,6 +22,12 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "SALU KE KAPDE | Brutalist Streetwear Delhi",
   description: "Wear what you are. Streetwear by Salu Ke Kapde. Delhi street market meets luxury fashion drop culture. 100% authentic print-inspired clothing.",
+  keywords: "streetwear, Delhi fashion, brutalist, print culture, drop culture, oversized, hoodies, tees",
+  openGraph: {
+    title: "SALU KE KAPDE | Brutalist Streetwear Delhi",
+    description: "Wear what you are. Raw Delhi streetwear — unapologetic and real.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
@@ -31,13 +37,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${bebasNeue.variable} ${dmSans.variable}`}>
-      <head>
-        {/* Additional custom meta tags or icons if needed */}
-      </head>
+      <head />
       <body className="bg-concrete-canvas text-ink font-dm-sans font-medium antialiased">
         <StoreHydrator />
         <Navbar />
-        <main className="min-h-screen pt-24 pb-20">
+        <main className="min-h-screen pt-28">
           {children}
         </main>
         <Footer />
